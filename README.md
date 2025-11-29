@@ -1,0 +1,1 @@
+The Library Management System is a terminal-based application developed using Python and MySQL, designed to handle essential library operations such as managing books, students, stock, and issuing/returning transactions. The project follows a modular structure and performs real-time database updates using SQL queries.
